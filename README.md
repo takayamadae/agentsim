@@ -1,4 +1,4 @@
-# genalgorithm
+# gfold
 
 [![Actions Status](https://github.com/coord-e/Miscellaneous/workflows/CI/badge.svg)](https://github.com/coord-e/Miscellaneous/actions?workflow=CI)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
