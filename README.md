@@ -1,6 +1,6 @@
-# 解散担当大臣
+# Miscellaneous
 
-[![Actions Status](https://github.com/coord-e/kaisantantoudaijin/workflows/CI/badge.svg)](https://github.com/coord-e/kaisantantoudaijin/actions?workflow=CI)
+[![Actions Status](https://github.com/coord-e/Miscellaneous/workflows/CI/badge.svg)](https://github.com/coord-e/Miscellaneous/actions?workflow=CI)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
 Discord の通話が解散できないオタクを解散させる解散担当大臣
